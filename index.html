@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="طلای آبی؛ تولید کلاژن نوع ۱ هیدرولیز شده از پوست ماهی تیلاپیا در مقیاس نیمه‌صنعتی با فناوری فراصوت (UAE) و چرخه اقتصاد چرخشی." />
+  <title>طلای آبی | تولید کلاژن نوع ۱ هیدرولیز شده از پوست ماهی تیلاپیا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #040914;
+      --bg-navy: #071426;
+      --surface: rgba(10, 26, 48, 0.78);
+      --surface-solid: #0a1a30;
+      --surface-gold: rgba(229, 184, 92, 0.08);
+      --cyan: #22d3ee;
+      --cyan-soft: #67e8f9;
+      --ocean: #0284c7;
+      --gold: #e5b85c;
+      --gold-soft: #f6d891;
+      --text: #f8fafc;
+      --text-body: #cbd5e1;
+      --muted: #94a3b8;
+      --border: rgba(34, 211, 238, 0.22);
+      --border-soft: rgba(255, 255, 255, 0.1);
+      --border-gold: rgba(229, 184, 92, 0.34);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max-w: 1140px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+      direction: rtl;
+      background-color: var(--bg-deep);
+      color: var(--text);
+      line-height: 1.75;
+      font-feature-settings: "tnum";
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.16), transparent 34%),
+        radial-gradient(circle at 88% 12%, rgba(229, 184, 92, 0.12), transparent 32%),
+        radial-gradient(circle at 50% 60%, rgba(2, 132, 199, 0.08), transparent 44%),
+        linear-gradient(180deg, #030710 0%, #061224 42%, #040a16 100%);
+      background-attachment: fixed;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Accent Line */
+    .top-accent {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #22d3ee 0%, #0284c7 48%, #e5b85c 100%);
+      z-index: 120;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 3px;
+      z-index: 100;
+      background: rgba(4, 9, 20, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand svg {
+      width: 36px;
+      height: 36px;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--cyan);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan-soft);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.36);
+      color: var(--cyan-soft);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: rgba(34, 211, 238, 0.24);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 48px;
+      position: relative;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid var(--border);
+      color: var(--cyan-soft);
+    }
+
+    .badge.gold {
+      background: rgba(229, 184, 92, 0.12);
+      border-color: var(--border-gold);
+      color: var(--gold-soft);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 6vw, 4.4rem);
+      font-weight: 900;
+      line-height: 1.15;
+      background: linear-gradient(115deg, #ffffff 8%, #fde6a8 52%, #e5b85c 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 14px;
+    }
+
+    .hero-kicker {
+      font-size: clamp(1.05rem, 1.8vw, 1.28rem);
+      font-weight: 700;
+      color: var(--cyan-soft);
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      font-size: 1.04rem;
+      color: var(--text-body);
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    .hero-desc strong {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 14px;
+      font-size: 0.96rem;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #22d3ee 0%, #0284c7 100%);
+      color: #03101e;
+      border: none;
+      box-shadow: 0 10px 26px rgba(34, 211, 238, 0.24);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(34, 211, 238, 0.34);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--border-gold);
+      color: var(--gold-soft);
+    }
+
+    /* Hero Graphic Card */
+    .hero-visual {
+      background: linear-gradient(165deg, rgba(11, 31, 58, 0.85) 0%, rgba(5, 14, 28, 0.92) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.42);
+    }
+
+    .hero-visual svg.helix {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .hero-visual-stat {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      border-top: 1px solid var(--border-soft);
+      padding-top: 14px;
+    }
+
+    .hero-visual-stat b {
+      color: var(--gold-soft);
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      margin-top: 38px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 14px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    .kpi-card.gold {
+      border-color: var(--border-gold);
+      background: linear-gradient(180deg, rgba(229, 184, 92, 0.12) 0%, rgba(10, 26, 48, 0.84) 100%);
+    }
+
+    .kpi-card .val {
+      display: block;
+      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+      font-weight: 900;
+      color: var(--cyan);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .kpi-card.gold .val {
+      color: var(--gold-soft);
+    }
+
+    .kpi-card .lbl {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .kpi-card .sub {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Generic Section */
+    section.block {
+      padding: 56px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .section-head {
+      margin-bottom: 30px;
+      max-width: 760px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 8px;
+      letter-spacing: 0.01em;
+    }
+
+    .section-tag.gold {
+      color: var(--gold-soft);
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      color: var(--text-body);
+      font-size: 0.98rem;
+    }
+
+    /* Two-column Problem/Solution */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .panel.accent-cyan {
+      border-color: var(--border);
+    }
+
+    .panel.accent-gold {
+      border-color: var(--border-gold);
+      background: linear-gradient(160deg, rgba(229, 184, 92, 0.08) 0%, rgba(10, 26, 48, 0.82) 100%);
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-box.gold {
+      background: rgba(229, 184, 92, 0.14);
+      border-color: var(--border-gold);
+    }
+
+    .panel h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      color: var(--text-body);
+      font-size: 0.95rem;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-right: 18px;
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 11px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    .accent-gold .bullet-list li::before {
+      background: var(--gold);
+    }
+
+    .bullet-list strong {
+      color: #fff;
+    }
+
+    /* Process 3 Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      position: relative;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.16);
+      border: 1px solid var(--border);
+      color: var(--cyan-soft);
+      font-weight: 900;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    .step-meta {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--gold-soft);
+    }
+
+    /* Mass balance strip */
+    .balance-strip {
+      background: linear-gradient(90deg, rgba(229, 184, 92, 0.1), rgba(34, 211, 238, 0.1));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .balance-node {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .balance-node strong {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .balance-node.gold strong {
+      color: var(--gold-soft);
+    }
+
+    .balance-node span {
+      font-size: 0.85rem;
+      color: var(--text-body);
+    }
+
+    .balance-arrow {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--cyan-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid var(--border);
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    table.compare {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      text-align: right;
+    }
+
+    table.compare th,
+    table.compare td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.94rem;
+      vertical-align: middle;
+    }
+
+    table.compare thead th {
+      background: rgba(4, 15, 30, 0.9);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+
+    table.compare thead th.tilapia-col {
+      color: var(--cyan-soft);
+      background: rgba(34, 211, 238, 0.12);
+    }
+
+    table.compare tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.compare td.feature {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    table.compare td.tilapia-val {
+      background: rgba(34, 211, 238, 0.05);
+      color: var(--gold-soft);
+      font-weight: 700;
+    }
+
+    table.compare td.mammal-val {
+      color: var(--muted);
+    }
+
+    /* Applications Pills */
+    .app-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .app-tag {
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-soft);
+      font-size: 0.84rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .highlight-stat {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--cyan-soft);
+      font-weight: 700;
+    }
+
+    /* Economics & Supply Bar */
+    .econ-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .econ-card {
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .econ-card .num {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: var(--gold-soft);
+      margin-bottom: 4px;
+    }
+
+    .econ-card .lbl {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .econ-card p {
+      font-size: 0.85rem;
+      color: var(--text-body);
+    }
+
+    .supply-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+    }
+
+    .supply-bar-track {
+      width: 100%;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      margin: 14px 0 10px;
+      display: flex;
+    }
+
+    .supply-bar-used {
+      width: 31%;
+      background: linear-gradient(90deg, #22d3ee, #0284c7);
+      height: 100%;
+    }
+
+    .supply-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.86rem;
+      color: var(--text-body);
+    }
+
+    .supply-legend strong {
+      color: var(--cyan-soft);
+    }
+
+    /* Roadmap */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .phase-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .phase-card.active {
+      border-color: var(--border);
+      background: linear-gradient(180deg, rgba(34, 211, 238, 0.1) 0%, rgba(10, 26, 48, 0.84) 100%);
+    }
+
+    .phase-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      background: rgba(229, 184, 92, 0.14);
+      color: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+    }
+
+    .phase-card.active .phase-badge {
+      background: rgba(34, 211, 238, 0.16);
+      color: var(--cyan-soft);
+      border-color: var(--border);
+    }
+
+    .phase-card h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .phase-card p {
+      font-size: 0.91rem;
+      color: var(--text-body);
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--border);
+      background: rgba(12, 34, 62, 0.88);
+      transform: translateY(-2px);
+    }
+
+    .contact-main {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .contact-val {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #fff;
+      word-break: break-all;
+    }
+
+    .address-card {
+      background: linear-gradient(160deg, rgba(229, 184, 92, 0.09) 0%, rgba(10, 26, 48, 0.88) 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .address-info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .address-info strong {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--gold-soft);
+    }
+
+    .address-info span {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .copy-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background: rgba(34, 211, 238, 0.16);
+      border-color: var(--border);
+      color: var(--cyan-soft);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 26px 0 92px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    /* Floating Call Button on Mobile/Desktop */
+    .fab-call {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      z-index: 110;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #22d3ee 0%, #0284c7 100%);
+      color: #04111f;
+      font-size: 0.9rem;
+      font-weight: 800;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 22px rgba(34, 211, 238, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .fab-call:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 150;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: #0e243e;
+      border: 1px solid var(--cyan);
+      color: #fff;
+      font-size: 0.86rem;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 920px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-visual {
+        order: -1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: right;
+        gap: 18px;
+        padding: 18px 20px;
+      }
+      .hero-visual svg.helix {
+        width: 96px;
+        margin: 0;
+        flex-shrink: 0;
+      }
+      .hero-visual-stat {
+        border-top: none;
+        padding-top: 0;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .split-grid,
+      .steps-grid,
+      .econ-grid,
+      .roadmap-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .hero {
+        padding: 36px 0 32px;
+      }
+      section.block {
+        padding: 40px 0;
+      }
+      .hero-actions {
+        flex-direction: column;
+      }
+      .btn-primary, .btn-secondary {
+        width: 100%;
+      }
+      .balance-strip {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .kpi-card {
+        padding: 18px 10px;
+      }
+      .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .copy-btn {
+        align-self: flex-end;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-accent"></div>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 3C24 3 9 20.5 9 30.2C9 38.4 15.7 45 24 45C32.3 45 39 38.4 39 30.2C39 20.5 24 3 24 3Z" fill="rgba(34,211,238,0.18)" stroke="#22d3ee" stroke-width="2.4"/>
+          <path d="M18 19C20.5 22 27.5 22 30 19M15.5 27C19 31.5 29 31.5 32.5 27M18 35C21 38 27 38 30 35" stroke="#e5b85c" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="24" cy="14" r="2.2" fill="#fde6a8"/>
+        </svg>
+        <div class="brand-text">
+          <strong>طلای آبی</strong>
+          <span>کلاژن نوع ۱ هیدرولیز شده تیلاپیا</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="منوی اصلی">
+        <a href="#overview">طرح</a>
+        <a href="#process">فرآیند</a>
+        <a href="#comparison">مقایسه</a>
+        <a href="#applications">کاربردها</a>
+        <a href="#economics">اقتصاد</a>
+        <a href="#roadmap">نقشه راه</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">ارتباط با تیم</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badges">
+          <span class="badge"><span class="dot"></span>برای اولین بار در ایران در مقیاس نیمه‌صنعتی</span>
+          <span class="badge gold"><span class="ltr">TRL 4</span> • فناوری فراصوت <span class="ltr">UAE</span></span>
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">طلای آبی</h1>
+            <p class="hero-kicker">تولید کلاژن نوع ۱ هیدرولیز شده از پوست ماهی تیلاپیا</p>
+            <p class="hero-desc">
+              استخراج کلاژن <strong>گرید پزشکی</strong> در مرحله اول و در نهایت <strong>گرید خوراکی</strong>
+              از ضایعات شیلات با چرخه اقتصاد چرخشی و ارزش افزوده بالا؛ جایگزینی پایدار، حلال و اقتصادی برای نمونه‌های وارداتی.
+            </p>
+            <div class="hero-actions">
+              <a href="tel:09135055796" class="btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.86 19.86 0 0 1 3.1 5.18 2 2 0 0 1 5.06 3h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L9 10.7a16 16 0 0 0 4.3 4.3l1.26-1.23a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+                تماس مستقیم: <span class="ltr">09135055796</span>
+              </a>
+              <a href="#process" class="btn-secondary">مشاهده مشخصات فنی و اقتصادی</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <svg class="helix" viewBox="0 0 300 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M90 20 C 230 60, 230 120, 90 160 S 90 250, 220 300" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+              <path d="M210 20 C 70 60, 70 120, 210 160 S 210 250, 80 300" stroke="#e5b85c" stroke-width="6" stroke-linecap="round"/>
+              <line x1="120" y1="62" x2="180" y2="62" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+              <line x1="115" y1="118" x2="185" y2="118" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+              <line x1="115" y1="204" x2="185" y2="204" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+              <line x1="120" y1="258" x2="180" y2="258" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+              <circle cx="118" cy="62" r="7" fill="#22d3ee"/>
+              <circle cx="182" cy="62" r="7" fill="#e5b85c"/>
+              <circle cx="114" cy="118" r="7" fill="#e5b85c"/>
+              <circle cx="186" cy="118" r="7" fill="#22d3ee"/>
+              <circle cx="114" cy="204" r="7" fill="#22d3ee"/>
+              <circle cx="186" cy="204" r="7" fill="#e5b85c"/>
+              <circle cx="118" cy="258" r="7" fill="#e5b85c"/>
+              <circle cx="182" cy="258" r="7" fill="#22d3ee"/>
+            </svg>
+            <div class="hero-visual-stat">
+              وزن مولکولی پپتیدها: <b>زیر ۳ کیلودالتون</b><br />
+              رطوبت محصول نهایی: <b>زیر ۶٪</b>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="val">۱۰٪</span>
+            <span class="lbl">راندمان موازنه جرم</span>
+            <span class="sub">۱۰ کیلوگرم پودر از ۱۰۰ کیلو پوست تر</span>
+          </div>
+          <div class="kpi-card">
+            <span class="val"><span class="ltr">+۹۰٪</span></span>
+            <span class="lbl">خلوص کلاژن</span>
+            <span class="sub">کلاژن نوع ۱ هیدرولیز شده</span>
+          </div>
+          <div class="kpi-card gold">
+            <span class="val">۴۰٪</span>
+            <span class="lbl">مزیت قیمتی</span>
+            <span class="sub">ارزان‌تر از نمونه وارداتی اروپایی</span>
+          </div>
+          <div class="kpi-card gold">
+            <span class="val">۱۰۰٪</span>
+            <span class="lbl">حلال</span>
+            <span class="sub">بدون محدودیت شرعی و آلرژیک</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem & Solution -->
+    <section class="block" id="overview">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">فرصت و ضرورت</span>
+          <h2 class="section-title">تبدیل پسماند شیلاتی به ماده اولیه راهبردی</h2>
+          <p class="section-desc">
+            کلاژن دریایی به دلیل زیست‌سازگاری بالا و نبود محدودیت‌های شرعی، یکی از پرتقاضاترین مواد اولیه در صنایع پزشکی، دارویی، آرایشی و غذایی است.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <div class="icon-box gold">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5b85c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <h3>چالش فعلی بازار و محیط زیست</h3>
+            </div>
+            <ul class="bullet-list">
+              <li>واردات سالانه <strong>۱۵۰ تا ۲۵۰ تن</strong> کلاژن دارویی و آرایشی به کشور با وابستگی ۱۰۰ درصدی به خارج.</li>
+              <li>خروج سالانه <strong>۶ تا ۱۰ میلیون دلار ارز</strong> برای تأمین این ماده اولیه استراتژیک.</li>
+              <li>دور ریختن حجم بالای پوست ماهی تیلاپیا به‌عنوان پسماند بی‌ارزش یا تبدیل آن به خوراک دام با قیمت بسیار پایین.</li>
+            </ul>
+          </div>
+
+          <div class="panel accent-cyan">
+            <div class="panel-head">
+              <div class="icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-6.36-2.64L3 16"/><path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6.36 2.64L21 8"/><polyline points="3 20 3 16 7 16"/><polyline points="21 4 21 8 17 8"/></svg>
+              </div>
+              <h3>راهکار «طلای آبی» بر پایه اقتصاد چرخشی</h3>
+            </div>
+            <ul class="bullet-list">
+              <li>استخراج پاک با کمک <strong>فناوری فراصوت (<span class="ltr">UAE</span>)</strong> بدون استفاده از مواد شیمیایی مخرب.</li>
+              <li>تکمیل چرخه اقتصاد چرخشی و تولید پودر کلاژن با خلوص بالای ۹۰ درصد و رطوبت زیر ۶ درصد.</li>
+              <li>ایجاد زنجیره تأمین داخلی، پایدار و مقرون‌به‌صرفه برای صنایع دانش‌بنیان و تولیدی کشور.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="block" id="process">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">فرآیند استخراج صنعتی</span>
+          <h2 class="section-title">سه مرحله کنترل‌شده از پوست تر تا پودر کلاژن خالص</h2>
+          <p class="section-desc">
+            به‌کارگیری امواج فراصوت (<span class="ltr">UAE</span>) همراه با هیدرولیز آنزیمی کنترل‌شده، راندمان استخراج را حفظ کرده و زمان فرآیند را به‌طور چشمگیری کاهش می‌دهد.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">۱</span>
+            <h3>پیش‌تیمار و چربی‌زدایی</h3>
+            <p>شستشو، فلس‌زدایی و تیمار قلیایی با سود رقیق جهت حذف کامل پروتئین‌های غیرکلاژنی و ناخالصی‌های چربی از بافت پوست تیلاپیا.</p>
+            <div class="step-meta">آماده‌سازی تمیز ماده اولیه</div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">۲</span>
+            <h3>انحلال اسیدی و فراصوت (<span class="ltr">UAE</span>)</h3>
+            <p>اعمال امواج فراصوت برای تسهیل نفوذ و عصاره‌گیری یکنواخت بدون تخریب ساختار مطلوب کلاژن و بدون مصرف مواد شیمیایی مخرب.</p>
+            <div class="step-meta">کاهش زمان: ۴۸ ساعت ← زیر ۶ ساعت</div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">۳</span>
+            <h3>هیدرولیز آنزیمی و تصعید انجمادی</h3>
+            <p>شکستن کنترل‌شده کلاژن به پپتیدهای سبک برای جذب سریع سلولی و خشک‌کردن انجمادی (فریزدرایینگ) در دمای منفی ۵۰ درجه سانتی‌گراد.</p>
+            <div class="step-meta">پپتیدهای زیر ۳ کیلودالتون • رطوبت زیر ۶٪</div>
+          </div>
+        </div>
+
+        <div class="balance-strip">
+          <div class="balance-node">
+            <strong>۱۰۰ کیلوگرم پوست تر تیلاپیا</strong>
+            <span>پسماند شیلاتی در دسترس</span>
+          </div>
+          <span class="balance-arrow">راندمان ۱۰ درصدی موازنه جرم ←</span>
+          <div class="balance-node gold">
+            <strong>۱۰ کیلوگرم پودر کلاژن خالص</strong>
+            <span>رطوبت زیر ۶٪ • خلوص بالای ۹۰٪</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Matrix -->
+    <section class="block" id="comparison">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">ماتریس برتری فنی</span>
+          <h2 class="section-title">چرا کلاژن ماهی تیلاپیا نسبت به منابع پستانداران برتر است؟</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th style="width: 26%;">ویژگی</th>
+                <th class="tilapia-col" style="width: 39%;">کلاژن ماهی تیلاپیا (طلای آبی)</th>
+                <th style="width: 35%;">کلاژن پستانداران (گاو / خوک)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feature">وزن مولکولی و جذب</td>
+                <td class="tilapia-val">بسیار پایین (زیر ۳ کیلودالتون) — جذب سلولی عالی</td>
+                <td class="mammal-val">بالا — جذب کندتر</td>
+              </tr>
+              <tr>
+                <td class="feature">زیست‌سازگاری</td>
+                <td class="tilapia-val">بسیار بالا — بدون سمیت</td>
+                <td class="mammal-val">متوسط</td>
+              </tr>
+              <tr>
+                <td class="feature">ریسک بیماری مشترک و آلرژی</td>
+                <td class="tilapia-val">صفر</td>
+                <td class="mammal-val">بالا</td>
+              </tr>
+              <tr>
+                <td class="feature">محدودیت‌های مذهبی (حلال)</td>
+                <td class="tilapia-val">۱۰۰٪ حلال — بدون محدودیت شرعی</td>
+                <td class="mammal-val">محدودیت شدید در بازارهای اسلامی</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Applications -->
+    <section class="block" id="applications">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag gold">دو مسیر تخصصی فرآوری</span>
+          <h2 class="section-title">کاربردهای دارویی، پزشکی، آرایشی و خوراکی</h2>
+          <p class="section-desc">
+            وزن مولکولی پایین و ساختار مجزای پپتیدهای تولیدی، جذب سلولی و تکثیر فیبروبلاست‌ها را سرعت می‌بخشد.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel accent-cyan">
+            <div class="panel-head">
+              <div class="icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S5.5 10.5 5.5 14.8a6.5 6.5 0 0 0 13 0C18.5 10.5 12 2.7 12 2.7z"/></svg>
+              </div>
+              <h3>مسیر اول: کاربردهای دارویی و زیست‌پزشکی</h3>
+            </div>
+            <ul class="bullet-list">
+              <li><strong>ترمیم سریع زخم و سوختگی:</strong> تولید هیدروژل‌ها و پانسمان‌های پیشرفته با کاهش التهاب زخم.</li>
+              <li><strong>مهندسی بافت:</strong> ساخت داربست‌های سه‌بعدی برای رشد و تکثیر سلول‌های بنیادی.</li>
+              <li><strong>صنایع داروسازی:</strong> ماده اولیه برای کپسول‌های دارویی و سیستم‌های رهایش کنترل‌شده دارو.</li>
+            </ul>
+            <div class="highlight-stat">تسریع انعقاد خون در هیدروژل‌های پیشرفته: ۱۰۴ ثانیه</div>
+          </div>
+
+          <div class="panel accent-gold">
+            <div class="panel-head">
+              <div class="icon-box gold">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e5b85c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg>
+              </div>
+              <h3>مسیر دوم: آرایشی، زیبایی و فراسودمند خوراکی</h3>
+            </div>
+            <ul class="bullet-list">
+              <li><strong>آرایشی و بهداشتی:</strong> آبرسانی عمیق سلولی، افزایش چشمگیر الاستیسیته پوست و خواص ضدپیری.</li>
+              <li><strong>صنایع غذایی (<span class="ltr">Nutricosmetics</span>):</strong> تولید مکمل‌های کلاژن خوراکی و نوشیدنی‌های غنی‌شده.</li>
+              <li><strong>سلامت اسکلتی:</strong> کمک به تقویت مفاصل و پیشگیری از پوکی استخوان.</li>
+            </ul>
+            <div class="app-tags">
+              <span class="app-tag">ضدپیری پوست</span>
+              <span class="app-tag">مکمل خوراکی</span>
+              <span class="app-tag">نوشیدنی فراسودمند</span>
+              <span class="app-tag">سلامت مفاصل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supply Chain & Economics -->
+    <section class="block" id="economics">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag gold">توجیه مالی و زنجیره تأمین</span>
+          <h2 class="section-title">پایداری ماده اولیه و مزیت اقتصادی رقابتی</h2>
+        </div>
+
+        <div class="econ-grid">
+          <div class="econ-card">
+            <div class="num">۱ تا ۲.۳ سال</div>
+            <div class="lbl">دوره بازگشت سرمایه</div>
+            <p>برآورد اقتصادی فاز صنعتی بر پایه هزینه پایین پسماند شیلاتی و فرآیند سریع فراصوت.</p>
+          </div>
+          <div class="econ-card">
+            <div class="num">۴۰٪ ارزان‌تر</div>
+            <div class="lbl">مزیت رقابتی قیمت</div>
+            <p>کاهش هزینه تمام‌شده نسبت به نمونه‌های وارداتی اروپایی با کیفیت هم‌رده.</p>
+          </div>
+          <div class="econ-card">
+            <div class="num">۶ تا ۱۰ میلیون دلار</div>
+            <div class="lbl">پتانسیل صرفه‌جویی ارزی</div>
+            <p>کاهش وابستگی کشور به واردات سالانه ۱۵۰ تا ۲۵۰ تن کلاژن.</p>
+          </div>
+        </div>
+
+        <div class="supply-card">
+          <h3 style="font-size: 1.12rem; font-weight: 800; color: #fff; margin-bottom: 6px;">امنیت زنجیره تأمین — قطب تیلاپیا در بافق یزد</h3>
+          <p style="font-size: 0.94rem; color: var(--text-body);">
+            با تولید سالانه <strong>۵۵۰ تن</strong> شیلات تیلاپیا تنها در مزارع بافق یزد، تأمین ماده اولیه به‌صورت پایدار تضمین شده است؛ برای دستیابی به تولید <strong>۱۲۰۰ کیلوگرم کلاژن خالص در سال</strong> در فاز صنعتی، تنها به <strong>۳۱ درصد</strong> از پسماند فعلی این منطقه نیاز است.
+          </p>
+          <div class="supply-bar-track" role="img" aria-label="سهم مصرف پسماند شیلاتی بافق یزد: ۳۱ درصد مصرفی و ۶۹ درصد ظرفیت آزاد">
+            <div class="supply-bar-used"></div>
+          </div>
+          <div class="supply-legend">
+            <span><strong>۳۱٪</strong> سهم مورد نیاز برای تولید ۱۲۰۰ کیلوگرم کلاژن در سال</span>
+            <span>۶۹٪ ظرفیت آزاد و پتانسیل توسعه</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="block" id="roadmap">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">چشم‌انداز توسعه</span>
+          <h2 class="section-title">مسیر مقیاس‌افزایی و ورود به بازار</h2>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="phase-card active">
+            <span class="phase-badge">فاز اول • کوتاه‌مدت</span>
+            <h3>مقیاس نیمه‌صنعتی و مجوزها</h3>
+            <p>تکمیل ظرفیت مقیاس نیمه‌صنعتی، اخذ مجوزهای کلیدی و تأمین پایدار نیاز لابراتوارهای تحقیقاتی و پزشکی داخلی.</p>
+          </div>
+          <div class="phase-card">
+            <span class="phase-badge">فاز دوم • میان‌مدت</span>
+            <h3>ورود به بازارهای <span class="ltr">B2B</span> و <span class="ltr">B2C</span></h3>
+            <p>تولید محصولات نهایی دارویی، آرایشی و مکمل‌های خوراکی تحت لیسانس با حاشیه سود بالا.</p>
+          </div>
+          <div class="phase-card">
+            <span class="phase-badge">فاز سوم • بلندمدت</span>
+            <h3>ارزآوری و صادرات منطقه‌ای</h3>
+            <p>صادرات منطقه‌ای کلاژن حلال دریایی به کشورهای خاورمیانه و حضور در بازار جهانی.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="block" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag gold">ارتباط و همکاری</span>
+          <h2 class="section-title">راه‌های ارتباط با تیم «طلای آبی»</h2>
+          <p class="section-desc">
+            برای دریافت اطلاعات فنی بیشتر، هماهنگی بررسی نمونه آزمایشگاهی یا مذاکره سرمایه‌گذاری و مشارکت از طریق راه‌های زیر با ما در ارتباط باشید.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <a href="tel:09135055796" class="contact-main">
+              <div class="icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.86 19.86 0 0 1 3.1 5.18 2 2 0 0 1 5.06 3h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L9 10.7a16 16 0 0 0 4.3 4.3l1.26-1.23a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">شماره تماس مستقیم</span>
+                <span class="contact-val"><span class="ltr">09135055796</span></span>
+              </div>
+            </a>
+            <button type="button" class="copy-btn" data-copy="09135055796" data-msg="شماره تماس کپی شد">کپی</button>
+          </div>
+
+          <a href="https://t.me/P_F_Z" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-main">
+              <div class="icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">تلگرام</span>
+                <span class="contact-val"><span class="ltr">@P_F_Z</span></span>
+              </div>
+            </div>
+            <span class="copy-btn">باز کردن</span>
+          </a>
+
+          <a href="https://eitaa.com/Peymanfahimizand" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-main">
+              <div class="icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">ایتا</span>
+                <span class="contact-val"><span class="ltr">@Peymanfahimizand</span></span>
+              </div>
+            </div>
+            <span class="copy-btn">باز کردن</span>
+          </a>
+
+          <div class="contact-card">
+            <a href="mailto:fahimipeyman@gmail.com" class="contact-main">
+              <div class="icon-box">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">ایمیل</span>
+                <span class="contact-val"><span class="ltr">fahimipeyman@gmail.com</span></span>
+              </div>
+            </a>
+            <button type="button" class="copy-btn" data-copy="fahimipeyman@gmail.com" data-msg="ایمیل کپی شد">کپی</button>
+          </div>
+        </div>
+
+        <div class="address-card">
+          <div class="address-info">
+            <div class="icon-box gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e5b85c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>نشانی دفتر</strong>
+              <span>کرمان، خیابان شهدای دارلک، شهدای دارلک دو</span>
+            </div>
+          </div>
+          <button type="button" class="copy-btn" data-copy="کرمان، خیابان شهدای دارلک، شهدای دارلک دو" data-msg="نشانی دفتر کپی شد">کپی نشانی</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>طلای آبی</strong> — تولید کلاژن نوع ۱ هیدرولیز شده از پوست ماهی تیلاپیا
+    </div>
+  </footer>
+
+  <a href="tel:09135055796" class="fab-call" aria-label="تماس سریع">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.86 19.86 0 0 1 3.1 5.18 2 2 0 0 1 5.06 3h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L9 10.7a16 16 0 0 0 4.3 4.3l1.26-1.23a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+    <span>تماس سریع</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer = null;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add("show");
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2200);
+      }
+
+      document.querySelectorAll("[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var val = btn.getAttribute("data-copy") || "";
+          var msg = btn.getAttribute("data-msg") || "کپی شد";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).then(function () {
+              showToast(msg);
+            }).catch(function () {
+              fallbackCopy(val, msg);
+            });
+          } else {
+            fallbackCopy(val, msg);
+          }
+        });
+      });
+
+      function fallbackCopy(text, msg) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast(msg);
+        } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>
